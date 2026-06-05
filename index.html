@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Verjährung">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Verjährungsrechner</title>
+<style>
+body{font-family:-apple-system,sans-serif;padding:1.2rem;max-width:520px;margin:0 auto;background:#fff;color:#111}
+@media(prefers-color-scheme:dark){body{background:#1a1a18;color:#f0efea}}
+h1{font-size:22px;margin-bottom:4px}
+p.sub{font-size:13px;color:#888;margin-bottom:1.5rem}
+label{display:block;font-size:12px;color:#888;margin-bottom:5px;margin-top:14px}
+select,input{display:block;width:100%;padding:12px 10px;font-size:16px;border:2px solid #ccc;border-radius:8px;background:#fff;color:#111;margin-bottom:0}
+@media(prefers-color-scheme:dark){select,input{background:#252523;color:#f0efea;border-color:#444}}
+select{-webkit-appearance:menulist;appearance:menulist}
+input[type=date]{-webkit-appearance:none;appearance:none}
+button{display:block;width:100%;margin-top:16px;padding:14px;font-size:17px;font-weight:600;background:#111;color:#fff;border:none;border-radius:8px;cursor:pointer}
+@media(prefers-color-scheme:dark){button{background:#f0efea;color:#111}}
+#out{margin-top:1.2rem;padding:14px 16px;border-radius:8px;font-size:15px;line-height:1.8;display:none}
+.g{background:#EAF3DE;color:#1a3a06}
+.a{background:#FAEEDA;color:#4a2800}
+.r{background:#FCEBEB;color:#4a0f0f}
+.p{background:#EEEDFE;color:#1e1a5a}
+@media(prefers-color-scheme:dark){.g{background:#173404;color:#c0dd97}.a{background:#412402;color:#fac775}.r{background:#501313;color:#f7c1c1}.p{background:#26215C;color:#cecbf6}}
+.big{font-size:22px;font-weight:700;display:block;margin-bottom:6px}
+.rows{font-size:13px;border-top:1px solid rgba(0,0,0,.15);margin-top:10px;padding-top:8px}
+.row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.row:last-child{border:none}
+.hint{font-size:12px;margin-top:8px;padding-top:8px;border-top:1px solid rgba(0,0,0,.12);opacity:.8}
+.foot{margin-top:2rem;font-size:11px;color:#aaa;line-height:1.6}
+</style>
+</head>
+<body>
+
+<h1>Verjährungsrechner</h1>
+<p class="sub">Belegtyp und Datum wählen, dann Berechnen tippen</p>
+
+<label>Belegtyp</label>
+<select id="sel">
+<option value="">-- Bitte wählen --</option>
+<optgroup label="Finanzen">
+<option value="Kontoauszug,3,Empfohlen fuer Streitigkeiten">Kontoauszug</option>
+<option value="Kreditvertrag,10,Bis zur vollstaendigen Tilgung plus 3 Jahre">Kreditvertrag / Darlehen</option>
+<option value="Wertpapiere,10,Steuerlicher Nachweis Abgeltungssteuer">Wertpapierkauf/-verkauf</option>
+</optgroup>
+<optgroup label="Steuern">
+<option value="Steuerbescheid,10,Einspruch und moegliche Nachpruefungen">Steuerbescheid</option>
+<option value="Steuerbeleg,10,Sonderausgaben und Werbungskosten">Steuerbeleg / Quittung</option>
+<option value="Alltagsquittung,1,Supermarktbon ohne steuerliche Bedeutung">Alltagsquittung (steuerirrelevant)</option>
+</optgroup>
+<optgroup label="Wohnen">
+<option value="Mietvertrag,3,Maengelansprueche nach 3 Jahren">Mietvertrag (beendet)</option>
+<option value="Mietquittung,3,Nachweis geleisteter Mietzahlungen">Mietquittung / Zahlung</option>
+<option value="Nebenkostenabrechnung,3,Einspruchsfrist und Nachforderungen">Nebenkostenabrechnung</option>
+<option value="Handwerkerrechnung Haus,5,Gewaehrleistung 634a BGB">Handwerkerrechnung (Haus)</option>
+<option value="Handwerkerrechnung Neubau,10,Bei Wohnungskauf oder Neubau">Handwerkerrechnung (Neubau)</option>
+</optgroup>
+<optgroup label="Versicherungen">
+<option value="Police Haftpflicht,5,Schadensansprueche koennen spaeter kommen">Police (Haftpflicht)</option>
+<option value="Schadensbericht,5,Bei Rechtsstreitigkeiten wichtig">Schadensbericht / Gutachten</option>
+</optgroup>
+<optgroup label="Gesundheit">
+<option value="Arztrechnung PKV,3,Fuer Erstattungsansprueche">Privatarztrechnung (PKV)</option>
+</optgroup>
+<optgroup label="Arbeit">
+<option value="Gehaltsabrechnung,3,Fuer Rentenansprueche bis zur Rente aufbewahren">Gehaltsabrechnung</option>
+<option value="Arbeitsvertrag,3,Ansprueche aus dem Arbeitsverhaeltnis">Arbeitsvertrag (beendet)</option>
+</optgroup>
+<optgroup label="Kaeufe">
+<option value="Kaufbeleg Elektronik,5,Gewaehrleistung 2 Jahre">Kaufbeleg Elektronik / Geraet</option>
+<option value="Abo Servicevertrag,3,Fuer eventuelle Nachforderungen">Abonnement / Servicevertrag</option>
+<option value="Mahnung Gerichtsbescheid,30,Vollstreckungstitel 30 Jahre">Mahnung mit Gerichtsbescheid</option>
+</optgroup>
+</select>
+
+<label>Datum des Belegs</label>
+<input type="date" id="dt">
+
+<button type="button" onclick="go()">Berechnen</button>
+
+<div id="out"></div>
+
+<p class="foot">Berechnung nach SS 195 und SS 199 BGB. Fristbeginn immer am 1. Januar des Folgejahres. Keine Rechtsberatung.</p>
+
+<script>
+var MON = ["Januar","Februar","Maerz","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"];
+function p(n){ return n < 10 ? "0"+n : ""+n; }
+var now = new Date();
+document.getElementById("dt").value = now.getFullYear()+"-"+p(now.getMonth()+1)+"-"+p(now.getDate());
+
+function go(){
+  var out = document.getElementById("out");
+  var sv  = document.getElementById("sel").value;
+  var dv  = document.getElementById("dt").value;
+  if(!sv || !dv){ out.style.display="none"; return; }
+  var sp   = sv.split(",");
+  var name = sp[0];
+  var yrs  = parseInt(sp[1]);
+  var hint = sp[2] ? sp[2] : "";
+  var dp   = dv.split("-");
+  var dY   = parseInt(dp[0]);
+  var dM   = parseInt(dp[1]) - 1;
+  var dD   = parseInt(dp[2]);
+  var stY  = dY + 1;
+  var exY  = stY + yrs - 1;
+  var tY   = now.getFullYear();
+  var tM   = now.getMonth();
+  var tD   = now.getDate();
+  var exp  = (tY > exY) || (tY === exY && tM === 11 && tD >= 31);
+  var ms   = new Date(exY,11,31).getTime() - new Date(tY,tM,tD).getTime();
+  var mon  = Math.round(ms/86400000/30);
+  var yr2  = Math.round(ms/86400000/365);
+  var col,stat,exStr;
+  if(exp){
+    col="g"; stat="Bereits verjährt - vernichtbar"; exStr="Bereits abgelaufen";
+  } else if(yrs>=30){
+    col="p"; stat="Noch ca. "+yr2+" Jahre aufbewahren"; exStr="31. Dezember "+exY;
+  } else if(mon<=12){
+    col="a"; stat="Läuft in "+mon+" Monat"+(mon===1?"":"en")+" ab"; exStr="31. Dezember "+exY;
+  } else {
+    col="r"; stat="Noch "+yr2+" Jahr"+(yr2===1?"":"e")+" aufbewahren"; exStr="31. Dezember "+exY;
+  }
+  out.className=col;
+  out.style.display="block";
+  out.innerHTML=
+    "<span class='big'>"+exStr+"</span>"+
+    "<b>"+name+"</b> - "+stat+
+    "<div class='rows'>"+
+    "<div class='row'><span>Belegdatum</span><span>"+dD+". "+MON[dM]+" "+dY+"</span></div>"+
+    "<div class='row'><span>Fristbeginn</span><span>1. Januar "+stY+"</span></div>"+
+    "<div class='row'><span>Frist</span><span>"+yrs+" Jahr"+(yrs===1?"":"e")+"</span></div>"+
+    "<div class='row'><span>Vernichtbar ab</span><span>"+exStr+"</span></div>"+
+    "</div>"+
+    (hint?"<div class='hint'>"+hint+"</div>":"");
+}
+</script>
+</body>
+</html>
